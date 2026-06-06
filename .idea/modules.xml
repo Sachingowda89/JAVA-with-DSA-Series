@@ -3,6 +3,7 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/Java with DSA series.iml" filepath="$PROJECT_DIR$/Java with DSA series.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../opps with java/opps with java.iml" filepath="$PROJECT_DIR$/../opps with java/opps with java.iml" />
     </modules>
   </component>
 </project>
